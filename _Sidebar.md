@@ -1,1 +1,1 @@
-# [새로운 페이지]() 
+# [새로운 페이지](docs/CONTRIBUTING.md) 
